@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SilverTechno 2026 | Silver Oak University</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Open Sans', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        'silver-oak': '#C0C0C0', /* Silver */
+                        'silver-dark': '#1a1a1a',
+                        'tech-blue': '#00F0FF',
+                        'tech-purple': '#7000FF',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .neon-text {
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3);
+        }
+
+        .clip-path-slant {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-silver-dark text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <i class="fas fa-university text-3xl text-tech-blue"></i>
+                    <div>
+                        <h1 class="font-heading font-bold text-xl tracking-wider uppercase">Silver Oak</h1>
+                        <p class="text-[10px] tracking-widest text-gray-400">UNIVERSITY</p>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home"
+                            class="hover:text-tech-blue transition-colors px-3 py-2 rounded-md text-sm font-semibold font-heading uppercase tracking-wide">Home</a>
+                        <a href="#about"
+                            class="hover:text-tech-blue transition-colors px-3 py-2 rounded-md text-sm font-semibold font-heading uppercase tracking-wide">About</a>
+                        <a href="#schedule"
+                            class="hover:text-tech-blue transition-colors px-3 py-2 rounded-md text-sm font-semibold font-heading uppercase tracking-wide">Schedule</a>
+                        <a href="#speakers"
+                            class="hover:text-tech-blue transition-colors px-3 py-2 rounded-md text-sm font-semibold font-heading uppercase tracking-wide">Speakers</a>
+                        <a href="#register"
+                            class="bg-tech-blue hover:bg-tech-blue/80 text-black px-6 py-2 rounded-full text-sm font-bold font-heading uppercase tracking-wide transition-all transform hover:scale-105 shadow-lg shadow-tech-blue/20">Register
+                            Now</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white focus:outline-none"
+                        onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-gray-900 border-b border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-tech-blue">Home</a>
+                <a href="#about"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-tech-blue">About</a>
+                <a href="#schedule"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-tech-blue">Schedule</a>
+                <a href="#speakers"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:text-tech-blue">Speakers</a>
+                <a href="#register" class="block px-3 py-2 rounded-md text-base font-bold text-tech-blue">Register
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="relative min-h-screen flex items-center justify-center overflow-hidden clip-path-slant bg-gradient-to-br from-gray-900 to-black">
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-tech-blue/5 skew-x-12 transform origin-top-right"></div>
+            <div class="absolute bottom-0 left-0 w-1/2 h-full bg-tech-purple/5 -skew-x-12 transform origin-bottom-left">
+            </div>
+            <div
+                class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1540575467063-17e6fc8a6a44?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center opacity-10 mix-blend-overlay">
+            </div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto mt-16">
+            <span
+                class="inline-block py-1 px-3 border border-tech-blue text-tech-blue rounded-full text-xs font-bold tracking-widest uppercase mb-6 animate-pulse-slow">March
+                15-17, 2026 • Ahmedabad</span>
+            <h1
+                class="text-6xl md:text-8xl font-heading font-black text-transparent bg-clip-text bg-gradient-to-r from-white via-silver-oak to-gray-400 mb-6 drop-shadow-2xl">
+                SILVER<span class="text-tech-blue neon-text">TECHNO</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 font-light max-w-3xl mx-auto mb-10 leading-relaxed">
+                Igniting Innovation at <span class="text-white font-semibold">Silver Oak University</span>. Join the
+                largest student-led technical festival of the year.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-5">
+                <a href="#register"
+                    class="px-8 py-4 bg-tech-blue text-black font-heading font-bold text-lg rounded-none uppercase tracking-wider hover:bg-white transition-all transform hover:-translate-y-1 shadow-[4px_4px_0px_0px_rgba(255,255,255,1)]">
+                    Register Now
+                </a>
+                <a href="#about"
+                    class="px-8 py-4 border border-white/30 text-white font-heading font-bold text-lg rounded-none uppercase tracking-wider hover:bg-white/10 transition-all">
+                    Explore Event
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gray-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div
+                        class="absolute -inset-4 border-2 border-tech-blue/30 rounded-lg transform translate-x-4 translate-y-4">
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Tech Fest Crowd"
+                        class="relative rounded-lg shadow-2xl grayscale hover:grayscale-0 transition-all duration-500">
+                </div>
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold text-white mb-6">Where <span
+                            class="text-tech-blue">Technology</span> Meets <span class="text-tech-purple">Culture</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        SilverTechno 2026 is Silver Oak University's flagship annual technical festival. It's a 3-day
+                        extravaganza celebrating innovation, creativity, and engineering excellence.
+                    </p>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        From electrifying hackathons and robotics wars to insightful workshops by industry leaders,
+                        SilverTechno offers a platform for students to showcase their talents and compete with the best
+                        minds.
+                    </p>
+
+                    <ul class="space-y-4">
+                        <li class="flex items-center text-gray-300">
+                            <i class="fas fa-check-circle text-tech-blue mr-3"></i> 50+ Technical & Non-Technical Events
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fas fa-check-circle text-tech-blue mr-3"></i> ₹5 Lakh+ Prize Pool
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fas fa-check-circle text-tech-blue mr-3"></i> Networking with Top Companies
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-24 bg-black relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-heading font-bold text-white uppercase tracking-wider">Event <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-tech-blue to-tech-purple">Timeline</span>
+                </h2>
+                <div class="w-24 h-1 bg-tech-blue mx-auto mt-4"></div>
+            </div>
+
+            <div class="relative border-l-2 border-white/10 ml-4 md:ml-12 space-y-12">
+                <!-- Day 1 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div
+                        class="absolute -left-[9px] top-0 w-5 h-5 rounded-full bg-tech-blue shadow-[0_0_10px_rgba(0,240,255,0.8)]">
+                    </div>
+                    <div class="glass-panel p-8 rounded-xl hover:border-tech-blue/50 transition-colors">
+                        <span class="text-tech-blue font-bold tracking-wider text-sm uppercase mb-2 block">Day 1 • March
+                            15 • 10:00 AM</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Grand Opening Ceremony</h3>
+                        <p class="text-gray-400">Inauguration by the Honorable Vice Chancellor. Keynote speech by
+                            special guests from ISRO.</p>
+                    </div>
+                </div>
+
+                <!-- Day 1 Event 2 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[9px] top-0 w-5 h-5 rounded-full bg-gray-700 border-2 border-gray-500">
+                    </div>
+                    <div class="glass-panel p-8 rounded-xl hover:border-tech-blue/50 transition-colors">
+                        <span class="text-gray-400 font-bold tracking-wider text-sm uppercase mb-2 block">Day 1 • March
+                            15 • 02:00 PM</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">Hackathon Begins</h3>
+                        <p class="text-gray-400">36-hour non-stop coding marathon. Themes: AI, Blockchain, and
+                            Sustainable Tech.</p>
+                    </div>
+                </div>
+
+                <!-- Day 2 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div
+                        class="absolute -left-[9px] top-0 w-5 h-5 rounded-full bg-tech-purple shadow-[0_0_10px_rgba(112,0,255,0.8)]">
+                    </div>
+                    <div class="glass-panel p-8 rounded-xl hover:border-tech-purple/50 transition-colors">
+                        <span class="text-tech-purple font-bold tracking-wider text-sm uppercase mb-2 block">Day 2 •
+                            March 16 • 11:00 AM</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">RoboWars & Drone Racing</h3>
+                        <p class="text-gray-400">High-octane battles in the arena. Witness the clash of metal and code.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Day 3 -->
+                <div class="relative pl-8 md:pl-12">
+                    <div
+                        class="absolute -left-[9px] top-0 w-5 h-5 rounded-full bg-white shadow-[0_0_10px_rgba(255,255,255,0.8)]">
+                    </div>
+                    <div class="glass-panel p-8 rounded-xl hover:border-white/50 transition-colors">
+                        <span class="text-white font-bold tracking-wider text-sm uppercase mb-2 block">Day 3 • March 17
+                            • 06:00 PM</span>
+                        <h3 class="text-2xl font-bold text-white mb-2">EDM Night & Closing</h3>
+                        <p class="text-gray-400">Cultural performances followed by an electrifying DJ night to wrap up
+                            the fest.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section id="speakers" class="py-24 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-heading font-bold text-white text-center mb-16 uppercase">Guest <span
+                    class="text-tech-blue">Speakers</span></h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Speaker 1 -->
+                <div class="group relative overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Speaker"
+                        class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-xl font-bold text-white">Dr. A. Sharma</h3>
+                        <p class="text-tech-blue text-sm uppercase tracking-wide font-bold mb-2">AI Researcher, Google
+                        </p>
+                        <p
+                            class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-4 group-hover:translate-y-0">
+                            Specializes in Neural Networks and Ethical AI.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 2 -->
+                <div class="group relative overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Speaker"
+                        class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-xl font-bold text-white">Ms. P. Patel</h3>
+                        <p class="text-tech-purple text-sm uppercase tracking-wide font-bold mb-2">CTO, TechStart</p>
+                        <p
+                            class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-4 group-hover:translate-y-0">
+                            Pioneer in Blockchain adoption for fintech.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 3 -->
+                <div class="group relative overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Speaker"
+                        class="w-full h-96 object-cover transition-transform duration-500 group-hover:scale-110 grayscale group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-xl font-bold text-white">Mr. R. Verma</h3>
+                        <p class="text-white text-sm uppercase tracking-wide font-bold mb-2">Robotics Engineer</p>
+                        <p
+                            class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-4 group-hover:translate-y-0">
+                            Designed autonomous rovers for lunar exploration.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="py-24 bg-gradient-to-br from-gray-900 to-black relative overflow-hidden">
+        <div
+            class="absolute top-0 right-0 w-96 h-96 bg-tech-blue/10 rounded-full mix-blend-screen filter blur-3xl opacity-20">
+        </div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="glass-panel p-8 md:p-12 rounded-2xl border-t-4 border-tech-blue shadow-2xl">
+                <h2 class="text-3xl font-heading font-bold text-white text-center mb-2">Secure Your Spot</h2>
+                <p class="text-gray-400 text-center mb-8">Join the tech revolution. Registration closes soon!</p>
+
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2" for="name">Full Name</label>
+                            <input
+                                class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded text-white focus:outline-none focus:border-tech-blue transition-colors"
+                                id="name" type="text" placeholder="Pushti Kadia">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2" for="email">Email Address</label>
+                            <input
+                                class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded text-white focus:outline-none focus:border-tech-blue transition-colors"
+                                id="email" type="email" placeholder="example@silveroakuni.ac.in">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2" for="phone">Phone Number</label>
+                            <input
+                                class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded text-white focus:outline-none focus:border-tech-blue transition-colors"
+                                id="phone" type="tel" placeholder="+91 99999 99999">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 text-sm font-bold mb-2"
+                                for="college">College/University</label>
+                            <input
+                                class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded text-white focus:outline-none focus:border-tech-blue transition-colors"
+                                id="college" type="text" placeholder="Silver Oak University">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-gray-400 text-sm font-bold mb-2" for="interest">Interested
+                            Events</label>
+                        <textarea
+                            class="w-full px-4 py-3 bg-black/40 border border-gray-700 rounded text-white focus:outline-none focus:border-tech-blue transition-colors h-24"
+                            id="interest" placeholder="Hackathon, RoboWars, Workshop..."></textarea>
+                    </div>
+
+                    <button
+                        class="w-full py-4 bg-gradient-to-r from-tech-blue to-blue-600 hover:from-blue-600 hover:to-tech-blue text-white font-bold uppercase tracking-wider rounded transition-all transform hover:-translate-y-1 shadow-lg"
+                        type="submit">
+                        Complete Registration
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <h3 class="text-white font-heading font-bold text-lg mb-4 uppercase tracking-wider">Silver Oak</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Silver Oak University is a premier university offering cutting-edge education and fostering
+                        innovation in technology and research.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="#home" class="hover:text-tech-blue transition-colors">Home</a></li>
+                        <li><a href="#events" class="hover:text-tech-blue transition-colors">Events</a></li>
+                        <li><a href="#sponsors" class="hover:text-tech-blue transition-colors">Sponsors</a></li>
+                        <li><a href="#contact" class="hover:text-tech-blue transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><i class="fas fa-map-marker-alt w-5"></i> S.G. Highway, Ahmedabad</li>
+                        <li><i class="fas fa-phone w-5"></i> +91 79660 46304</li>
+                        <li><i class="fas fa-envelope w-5"></i> info@silveroakuni.ac.in</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-tech-blue hover:text-white transition-all"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-tech-blue hover:text-white transition-all"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-tech-blue hover:text-white transition-all"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-tech-blue hover:text-white transition-all"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 text-sm">© 2026 Silver Oak University. All rights reserved.</p>
+                <p class="text-gray-600 text-sm flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
